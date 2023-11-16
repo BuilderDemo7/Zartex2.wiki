@@ -322,3 +322,34 @@ Optional Parameters:
 ### Example
 `-- This example creates a Ford Bruiser in downtown.`                                 
 `local Vehicle = MISSION.CreateVehicle(-836.8671, 0.5190547, 1486.318, 0, 0x6, 0, "Vehicle")`
+
+## `CreateCharacterInVehicle(Actor vehicle, int role, string personality, int personalityId, int personalityIndex, float health, float felony, int weapon, float vulnerability, float sx = 0, float sy = 0, float sz = 0, byte seatType = 2, string note = "", int flags = 131073, byte r = 0, byte g = 155, int b = 200)`
+Creates a actor of the type of Character in a vehicle.
+
+Returns:
+* `Actor` class of this type of node.
+* **Otherwise**: A error if arguments are invalid.
+
+Required Parameters:
+* vehicle : The vehicle to put this character in.
+* personality : A string containing the name of the personality of this character.
+* personalityId : The personality ID of this character.
+* personalityIndex : The personality index of this character.
+* health : The amount of health of this character from 0 to 1.
+* felony : The amount of felony (crime) of this character. (only affects player)
+* weapon : A number representing the ID of a weapon's ID.
+* vulnerability : Vulnerability of your character. (lower = stronger this character is, higher = weaker this character is)
+
+Optional Parameters:
+* sx,sy,sz : The seat offset where this character is sitting relative to the vehicle.
+* seatType : The type of the seat the character is sitting down. (1 = one-handed wheel, 2 = two-handed wheel, 3 = heavy vehicle, 10 = passenger)
+* note     : A note you want to add to this definition.
+* flags    : A number containing extra information for this definition.
+* r        : The amount of red to the color of this definition.
+* g        : The amount of green to the color of this definition.
+* b        : The amount of blue to the color of this definition.
+
+### Example
+`-- Creates the player in a Ford Bruiser with a generic seat offset.`                    
+`local Vehicle = MISSION.CreateVehicle(-836.8671, 0.5190547, 1486.318, 0, 0x6, 0, "Vehicle")`              
+`local Player = MISSION.CreateCharacter(Vehicle, 0, 1, "Player", -1, -1, 1.0, 0.0, 0, 1.0,      -0.1, -0.1, 0.1, 1)`
