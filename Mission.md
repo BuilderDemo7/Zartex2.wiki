@@ -355,4 +355,4 @@ Optional Parameters:
 ### Example
 `-- Creates the player in a Ford Bruiser with a generic seat offset.`                    
 `local Vehicle = MISSION.CreateVehicle(-836.8671, 0.5190547, 1486.318, 0, 0x6, 0, "Vehicle")`              
-`local Player = MISSION.CreateCharacter(Vehicle, 0, 1, "Player", -1, -1, 1.0, 0.0, 0, 1.0,      -0.1, -0.1, 0.1, 1)`
+`local Player = MISSION.CreateCharacterInVehicle(Vehicle, 0, 1, "Player", -1, -1, 1.0, 0.0, 0, 1.0,      -0.1, -0.1, 0.1, 1)`
