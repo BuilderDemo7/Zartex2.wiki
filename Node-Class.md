@@ -1,5 +1,5 @@
 # Node
-Node class is a class made for storing `NodeDefinition` data adapted for Lua,         
+`Node` class is a class made for storing `NodeDefinition` data adapted for Lua,         
 this page shows accessable keys and methods in this class.
 # Keys
 * A collection of wires containing wire collection data: `CollectionOfWires wireCollection`
