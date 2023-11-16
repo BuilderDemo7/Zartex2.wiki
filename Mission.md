@@ -38,7 +38,7 @@ Optional Parameters:
 `local LogicStart = MISSION.LogicStart("Example Sample - LogicStart")`                       
 `-- Debug text (equivalent to print() function, but Driv3r disabled debug text)`                    
 `LogicStart.wireCollection.Add(MISSION.DebugText("Hello, World!")) -- adds functionality to LogicStart`    
-## `ActorCreation(Actor actor, int activity=1, int flags=0, string note = "", int r = 0, int g = 200, int b = 122)`
+## `ActorCreation(Actor actor, [ int activity=1, int flags=0, string note = "", int r = 0, int g = 200, int b = 122)`
 Spawns a actor in the actor list that hasn't spawned yet,           
 This is applied when the first digit of your actor's flag is set to `0`.     
 Pretty _useful_ for actors that can't be created by this flag.
@@ -60,6 +60,22 @@ Optional Parameters:
 
 ### Example
 No example available for this function.
+## `DestroyActor(Actor actor, [ int flags = 0, string note = "", int r = 0, int g = 200, int b = 122)`
+Despawns an actor that is spawned in the game. this function is derivated from function `ActorCreation`.
+
+Returns:
+* `Node` class of this type of node.
+
+Required Parameters:
+* actor : The actor to spawn.
+
+Optional Parameters:
+* flags    : A number containing extra information for this definition.
+* note     : A note you want to add to this definition.
+* r        : The amount of red to the color of this definition.
+* g        : The amount of green to the color of this definition.
+* b        : The amount of blue to the color of this definition.
+
 ## `Timer(float interval, [ int flags = 1,string note = "", int r = 155, int g = 55, int b = 0)`
 A timer node that works like a thread sleep function
 
@@ -207,8 +223,11 @@ Optional Parameters:
 * g        : The amount of green to the color of this definition.
 * b        : The amount of blue to the color of this definition.       
 # Traffic Functions
-## `CopControl(int chasers, int type=1, int aggresion=5, int armor=2, int goonWeapon1=1, int goonWeapon2=0, int goonWeapon3=0, int flags = 524290, string note = "", int r = 0, int g = 200, int b = 122)`
+## `CopControl(int chasers, [ int type=1, int aggresion=5, int armor=2, int goonWeapon1=1, int goonWeapon2=0, int goonWeapon3=0, int flags = 524290, string note = "", int r = 0, int g = 200, int b = 122)`
 Controls the density of the police/pursuers in the game.
+
+Returns:
+* `Node` class of this type of node.
 
 Required Parameters:
 * chasers : Number of max pursuers.
@@ -227,3 +246,31 @@ Optional Parameters:
 * b        : The amount of blue to the color of this definition.
 
 # Actor Functions          
+## `CreateCharacter(float x, float y, float z, float angle, int role, string personality, int personalityId, int personalityIndex, float health, float felony, int weapon, float vulnerability, [ string note="", int flags = 131073, byte r = 0,byte g = 155,int b = 200)`
+Creates a actor of the type of Character.
+
+Returns:
+* `Node` class of this type of node.
+* **Otherwise**: A error if arguments are invalid.
+
+Required Parameters:
+* x,y,z : The position of your character.
+* angle : The angle that your character is facing in degrees.
+* personality : A string containing the name of the personality of this character.
+* personalityId : The personality ID of this character.
+* personalityIndex : The personality index of this character.
+* health : The amount of health of this character from 0 to 1.
+* felony : The amount of felony (crime) of this character. (only affects player)
+* weapon : A number representing the ID of a weapon's ID.
+* vulnerability : Vulnerability of your character. (lower = stronger this character is, higher = weaker this character is)
+
+Optional Parameters:
+* note     : A note you want to add to this definition.
+* flags    : A number containing extra information for this definition.
+* r        : The amount of red to the color of this definition.
+* g        : The amount of green to the color of this definition.
+* b        : The amount of blue to the color of this definition.
+
+### Example
+`-- Creates the player`                                  
+`local Player = MISSION.CreateCharacter(-1894.65, 1, -453.17, 0, 1, "Player", -1, -1, 1.0, 0.0, 0, 1.0)`
