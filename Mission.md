@@ -10,7 +10,7 @@
 * `Node`  : A **logic node** in node definitions
 * `CollectionOfWires` : **Wire collection** containing wire nodes
 
-# Functions : `LuaMissionScript`
+# Main Functions
 List of functions for the class `LuaMissionScript` (`MISSION`) below, with some examples to let you knowing how to use it properly.
 
 ## `CreateWireCollection(int nWires = 0)`
@@ -38,6 +38,28 @@ Optional Parameters:
 `local LogicStart = MISSION.LogicStart("Example Sample - LogicStart")`                       
 `-- Debug text (equivalent to print() function, but Driv3r disabled debug text)`                    
 `LogicStart.wireCollection.Add(MISSION.DebugText("Hello, World!")) -- adds functionality to LogicStart`    
+## `ActorCreation(Actor actor, int activity=1, int flags=0, string note = "", int r = 0, int g = 200, int b = 122)`
+Spawns a actor in the actor list that hasn't spawned yet,           
+This is applied when the first digit of your actor's flag is set to `0`.     
+Pretty _useful_ for actors that can't be created by this flag.
+
+Returns:
+* `Node` class of this type of node.
+* **Otherwise**: A error if the inputed actor is invalid.
+
+Required Parameters:
+* actor : The actor to spawn.
+
+Optional Parameters:
+* activity : A number representing the type of activity to spawn the inputed actor. (1 = spawn, 2 = despawn)
+* flags    : A number containing extra information for this definition.
+* note     : A note you want to add to this definition.
+* r        : The amount of red to the color of this definition.
+* g        : The amount of green to the color of this definition.
+* b        : The amount of blue to the color of this definition.
+
+### Example
+No example available for this function.
 ## `Timer(float interval, [ int flags = 1,string note = "", int r = 155, int g = 55, int b = 0)`
 A timer node that works like a thread sleep function
 
@@ -98,3 +120,110 @@ Optional Parameters:
 ### Example
 `local LogicStart = MISSION.LogicStart("Example Sample - DisplayMessage")`
 `LogicStart.wireCollection.Add(MISSION.DisplayMessage(0,5))`
+## `MusicControl(int type, [ int flags = 1, string note = "", int r = 55, int g = 100, int b = 255)`
+Controls the type of music that is playing in-game.
+
+Returns:
+* `Node` class of this type of node.
+
+Required Parameters:  
+* type : The type of music (0 = muted, 1 = normal, 2 = chase, 3 = fade).
+
+Optional Parameters:
+* flags    : A number containing extra information for this definition.
+* note     : A note you want to add to this definition.
+* r        : The amount of red to the color of this definition.
+* g        : The amount of green to the color of this definition.
+* b        : The amount of blue to the color of this definition.
+
+### Example
+`local LogicStart = MISSION.LogicStart("Example Sample - MusicControl")`                      
+`LogicStart.wireCollection.Add(MISSION.MusicControl(2)) -- Set music type to chase type` 
+## FadeIn(float duration=0.3f,byte R = 0, byte G = 0, byte B = 0, byte A = 0, string note = "FadeIn()", int r = 255, int g = 200, int b = 128)
+Fades in screen, this is a automatic function derivated from `FadeControl`.
+
+Returns:
+* `Node` class of this type of node.
+
+Optional Parameters:
+* duration : The duration of the fade animation.
+* R        : The amount of red to the fade color.
+* G        : The amount of green to the fade color.
+* B        : The amount of blue to the fade color.
+* A        : The amount of alpha to the fade color.
+* note     : A note you want to add to this definition.
+* r        : The amount of red to the color of this definition.
+* g        : The amount of green to the color of this definition.
+* b        : The amount of blue to the color of this definition.
+
+### Example
+No example available for this function.
+## FadeOut(float duration=0.3f,byte R = 0, byte G = 0, byte B = 0, byte A = 0, string note = "FadeOut()", int r = 255, int g = 200, int b = 128)
+Fades out screen, this is a automatic function derivated from `FadeControl`.
+
+Returns:
+* `Node` class of this type of node.
+
+Optional Parameters:
+* duration : The duration of the fade animation.
+* R        : The amount of red to the fade color.
+* G        : The amount of green to the fade color.
+* B        : The amount of blue to the fade color.
+* A        : The amount of alpha to the fade color.
+* note     : A note you want to add to this definition.
+* r        : The amount of red to the color of this definition.
+* g        : The amount of green to the color of this definition.
+* b        : The amount of blue to the color of this definition.
+
+### Example
+No example available for this function.
+## `FailMission(int message, [ float failDelay = 2.0f, int flags = 0, string note = "", int r = 0, int g = 200, int b = 122)`
+Fails the mission.
+
+Returns:
+* `Node` class of this type of node.
+
+Required Parameters:  
+* message : A number representing the ID of a localised string.
+                            
+Optional Parameters:
+* failDelay : The time in seconds given to show you mission failed menu.
+* flags    : A number containing extra information for this definition.
+* note     : A note you want to add to this definition.
+* r        : The amount of red to the color of this definition.
+* g        : The amount of green to the color of this definition.
+* b        : The amount of blue to the color of this definition.
+### Example
+`-- Let's say the variable "Player" is a actor and exists in your mission`                    
+`local playerIsDead = MISSION.CharacterHasDied(Player)`                    
+`playerIsDead.wireCollection.Add(MISSION.FailMission(0)) -- fail the mission`      
+## `MissionComplete(bool nodelay=true,string note = "", int r = 0, int g = 200, int b = 122)`  
+Completes the mission, depending on your mission it can play part 1, 2, 3, etc. of your mission until it's complete.
+
+Optional Parameters:
+* nodelay  : The boolean representing if the mission will be complete instantly or not.
+* note     : A note you want to add to this definition.
+* r        : The amount of red to the color of this definition.
+* g        : The amount of green to the color of this definition.
+* b        : The amount of blue to the color of this definition.       
+# Traffic Functions
+## `CopControl(int chasers, int type=1, int aggresion=5, int armor=2, int goonWeapon1=1, int goonWeapon2=0, int goonWeapon3=0, int flags = 524290, string note = "", int r = 0, int g = 200, int b = 122)`
+Controls the density of the police/pursuers in the game.
+
+Required Parameters:
+* chasers : Number of max pursuers.
+
+Optional Parameters:
+* type : The type of pursuers
+* aggresion
+* armor
+* goonWeapon1
+* goonWeapon2
+* goonWeapon3
+* flags    : A number containing extra information for this definition.
+* note     : A note you want to add to this definition.
+* r        : The amount of red to the color of this definition.
+* g        : The amount of green to the color of this definition.
+* b        : The amount of blue to the color of this definition.
+
+# Actor Functions          
