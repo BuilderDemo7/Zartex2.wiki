@@ -66,7 +66,7 @@ Optional Parameters:
 No example available for this function.
 
 ## `DestroyActor(Actor actor, [ int flags = 0, string note = "", int r = 0, int g = 200, int b = 122)`
-Despawns an actor that is spawned in the game. this function is derivated from function `ActorCreation`.
+Despawns an actor that is spawned in the game. this function is automatic, derivated from function [`ActorCreation`](https://github.com/BuilderDemo7/Zartex2/wiki/Mission/_edit#actorcreationactor-actor--int-activity1-int-flags0-string-note---int-r--0-int-g--200-int-b--122).
 
 Returns:
 * `Node` class of this type of node.
@@ -171,7 +171,8 @@ Optional Parameters:
 `LogicStart.wireCollection.Add(MISSION.MusicControl(2)) -- Set music type to chase type` 
 
 ## `FadeIn(float duration=0.3f,byte R = 0, byte G = 0, byte B = 0, byte A = 0, string note = "FadeIn()", int r = 255, int g = 200, int b = 128)`
-Fades in screen, this is a automatic function derivated from `FadeControl` which is why `FadeControl` isn't present here.
+Fades in screen, this is a automatic function derivated from `FadeControl` which is why `FadeControl` isn't present here.                          
+**Counterpart**: [`FadeOut`](https://github.com/BuilderDemo7/Zartex2/wiki/Mission/_edit#fadeoutfloat-duration03fbyte-r--0-byte-g--0-byte-b--0-byte-a--0-string-note--fadeout-int-r--255-int-g--200-int-b--128)
 
 Returns:
 * `Node` class of this type of node.
@@ -191,7 +192,8 @@ Optional Parameters:
 No example available for this function.
 
 ## `FadeOut(float duration=0.3f,byte R = 0, byte G = 0, byte B = 0, byte A = 0, string note = "FadeOut()", int r = 255, int g = 200, int b = 128)`
-Fades out screen, this is a automatic function derivated from `FadeControl` which is why `FadeControl` isn't present here.
+Fades out screen, this is a automatic function derivated from `FadeControl` which is why `FadeControl` isn't present here.                          
+**Counterpart**: [`FadeIn`](https://github.com/BuilderDemo7/Zartex2/wiki/Mission/_edit#fadeinfloat-duration03fbyte-r--0-byte-g--0-byte-b--0-byte-a--0-string-note--fadein-int-r--255-int-g--200-int-b--128)
 
 Returns:
 * `Node` class of this type of node.
@@ -324,7 +326,8 @@ Optional Parameters:
 `local Vehicle = MISSION.CreateVehicle(-836.8671, 0.5190547, 1486.318, 0, 0x6, 0, "Vehicle")`
 
 ## `CreateCharacterInVehicle(Actor vehicle, int role, string personality, int personalityId, int personalityIndex, float health, float felony, int weapon, float vulnerability, float sx = 0, float sy = 0, float sz = 0, byte seatType = 2, string note = "", int flags = 131073, byte r = 0, byte g = 155, int b = 200)`
-Creates a actor of the type of Character in a vehicle.
+Creates a actor of the type of Character in a vehicle.                            
+**From**: [`CreateCharacter`](https://github.com/BuilderDemo7/Zartex2/wiki/Mission/_edit#createcharacterfloat-x-float-y-float-z-float-angle-int-role-string-personality-int-personalityid-int-personalityindex-float-health-float-felony-int-weapon-float-vulnerability--string-note-int-flags--131073-byte-r--0byte-g--155int-b--200)
 
 Returns:
 * `Actor` class of this type of node.
