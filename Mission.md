@@ -266,7 +266,7 @@ Optional Parameters:
 ### Example
 No example available for this function.
 
-# Actor Functions          
+# Actor Instantiating Functions          
 ## `CreateCharacter(float x, float y, float z, float angle, int role, string personality, int personalityId, int personalityIndex, float health, float felony, int weapon, float vulnerability, [ string note="", int flags = 131073, byte r = 0,byte g = 155,int b = 200)`
 Creates a actor of the type of Character.
 
