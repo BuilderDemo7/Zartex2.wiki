@@ -15,6 +15,7 @@ Let's start up by creating our player:
 `local Player = MISSION.CreateCharacter(X,Y,Z,angle, 1, "Player", -1, -1, 1.0, 0.0, 0, 1.0)`
 
 And don't forget to set what city in the game you're working with, for example:
+
 `MISSION.missionSummary.Level = "Miami_Day"`
 
 Good job! now let's begin scripting our logic for the mission where everything is really going to happen to the game!
