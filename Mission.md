@@ -1,8 +1,9 @@
-`MISSION` is a global variable containing mission data, such as wire collections, logic nodes, actors, objects, etc.
+`MISSION` is a global variable containing mission data, such as wire collections, logic nodes, actors, objects, etc.                    
+and this class share A LOT of methods, so if you want to learn how to use them faster use these examples [here](https://github.com/BuilderDemo7/Zartex2/tree/main/Scripts).
 
 # Keys                     
-`.missionData` (READ-ONLY) - A userdata that contains mission data.           
-`.missionSummary` - A userdata containing summary data of the mission.        
+`missionData` (READ-ONLY) - A userdata that contains mission data.           
+`missionSummary` - A userdata containing summary data of the mission.        
 
 # Classes
 * `LuaMissionScript` (`MISSION`)
