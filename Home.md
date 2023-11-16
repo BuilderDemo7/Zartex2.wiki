@@ -22,3 +22,8 @@ Good job! now let's begin scripting our logic for the mission where everything i
 Let's start with our logic start:
 
 `local LogicStart = MISSION.LogicStart("Mission Name - Start")`
+
+## Driv3r Lua Operation
+Once you're all done scripting your Lua mission script open Zartex 2.0;             
+Go to **File >> Import Lua Script** (but remember to open a .mpc file as base first)              
+Select your file and have fun! any errors will be displayed if the file is invalid so make sure to fix them first.
