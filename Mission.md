@@ -1,4 +1,7 @@
-Main global variable containing mission data:
+`MISSION` is a global variable containing mission data, such as wire collections, logic nodes, actors, objects, etc.
 
-`MISSION` - Userdata containing the mission data.
-`MISSION.missionSummary` - Userdata containing summary data of the mission.
+# Keys                     
+`.missionData` (READ-ONLY) - A userdata that contains mission data.           
+`.missionSummary` - A userdata containing summary data of the mission.        
+
+# Functions
