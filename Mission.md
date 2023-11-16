@@ -21,8 +21,10 @@ Returns:
 
 Optional Parameters:
 * nWires : number of wires you want to instantiate in the same collection of wires
+
 ### Example
 No example available for this function.
+
 ## `LogicStart(string note = "", int r = 0, int g = 200, int b = 122)`
 This function allows you create a collection of wires (wire collection) to the mission data.    
          
@@ -34,10 +36,12 @@ Optional Parameters:
 * r    : The amount of red to the color of this definition.
 * g    : The amount of green to the color of this definition.
 * b    : The amount of blue to the color of this definition.
+
 ### Example
 `local LogicStart = MISSION.LogicStart("Example Sample - LogicStart")`                       
 `-- Debug text (equivalent to print() function, but Driv3r disabled debug text)`                    
-`LogicStart.wireCollection.Add(MISSION.DebugText("Hello, World!")) -- adds functionality to LogicStart`    
+`LogicStart.wireCollection.Add(MISSION.DebugText("Hello, World!")) -- adds functionality to LogicStart`   
+ 
 ## `ActorCreation(Actor actor, [ int activity=1, int flags=0, string note = "", int r = 0, int g = 200, int b = 122)`
 Spawns a actor in the actor list that hasn't spawned yet,           
 This is applied when the first digit of your actor's flag is set to `0`.     
@@ -60,6 +64,7 @@ Optional Parameters:
 
 ### Example
 No example available for this function.
+
 ## `DestroyActor(Actor actor, [ int flags = 0, string note = "", int r = 0, int g = 200, int b = 122)`
 Despawns an actor that is spawned in the game. this function is derivated from function `ActorCreation`.
 
@@ -76,6 +81,9 @@ Optional Parameters:
 * g        : The amount of green to the color of this definition.
 * b        : The amount of blue to the color of this definition.
 
+### Example
+No example available for this function.
+
 ## `Timer(float interval, [ int flags = 1,string note = "", int r = 155, int g = 55, int b = 0)`
 A timer node that works like a thread sleep function
 
@@ -91,12 +99,14 @@ Optional Parameters:
 * r     : The amount of red to the color of this definition.
 * g     : The amount of green to the color of this definition.
 * b     : The amount of blue to the color of this definition.
+
 ### Example
 `local LogicStart = MISSION.LogicStart("Example Sample - Timer")`                                 
 `local Timer = MISSION.Timer(4.5) -- 4 seconds and 500 miliseconds timer`                                 
 `LogicStart.wireCollection.Add(Timer) -- adds it's functionality to the logic start`                   
 `-- displays a message to the player`                      
-`Timer.wireCollection.Add(MISSION.DisplayMessage(0,5))`           
+`Timer.wireCollection.Add(MISSION.DisplayMessage(0,5))`   
+        
 ## `DebugText(string message, [ int flags = 1, string note = "", int r = 155, int g = 55, int b = 0)`
 A disabled function to the game, if you want to debug text with this function you better use it in [Driv3r Xbox Press Demo](https://hiddenpalace.org/Driv3r_(Feb_5,_2004_prototype)).        
 
@@ -112,9 +122,11 @@ Optional Parameters:
 * r     : The amount of red to the color of this definition.
 * g     : The amount of green to the color of this definition.
 * b     : The amount of blue to the color of this definition.
+
 ### Example
 `local LogicStart = MISSION.LogicStart("Example Sample - DebugText")`                                           
-`LogicStart.wireCollection.Add(MISSION.DebugText("Hello, World!")) -- adds the debug text to the logic start.`    
+`LogicStart.wireCollection.Add(MISSION.DebugText("Hello, World!")) -- adds the debug text to the logic start.` 
+   
 ## `DisplayMessage(int localisedStringId,int duration,int priority = 100, int flags = 65536, string note = "DisplayMessage()", int r = 55, int g = 255, int b = 0)`
 Creates a node that displays a message to the player. 
 The message must be a localised string ID.
@@ -133,9 +145,11 @@ Optional Parameters:
 * r        : The amount of red to the color of this definition.
 * g        : The amount of green to the color of this definition.
 * b        : The amount of blue to the color of this definition.
+
 ### Example
 `local LogicStart = MISSION.LogicStart("Example Sample - DisplayMessage")`
 `LogicStart.wireCollection.Add(MISSION.DisplayMessage(0,5))`
+
 ## `MusicControl(int type, [ int flags = 1, string note = "", int r = 55, int g = 100, int b = 255)`
 Controls the type of music that is playing in-game.
 
@@ -155,8 +169,9 @@ Optional Parameters:
 ### Example
 `local LogicStart = MISSION.LogicStart("Example Sample - MusicControl")`                      
 `LogicStart.wireCollection.Add(MISSION.MusicControl(2)) -- Set music type to chase type` 
-## FadeIn(float duration=0.3f,byte R = 0, byte G = 0, byte B = 0, byte A = 0, string note = "FadeIn()", int r = 255, int g = 200, int b = 128)
-Fades in screen, this is a automatic function derivated from `FadeControl`.
+
+## `FadeIn(float duration=0.3f,byte R = 0, byte G = 0, byte B = 0, byte A = 0, string note = "FadeIn()", int r = 255, int g = 200, int b = 128)`
+Fades in screen, this is a automatic function derivated from `FadeControl` which is why `FadeControl` isn't present here.
 
 Returns:
 * `Node` class of this type of node.
@@ -174,8 +189,9 @@ Optional Parameters:
 
 ### Example
 No example available for this function.
-## FadeOut(float duration=0.3f,byte R = 0, byte G = 0, byte B = 0, byte A = 0, string note = "FadeOut()", int r = 255, int g = 200, int b = 128)
-Fades out screen, this is a automatic function derivated from `FadeControl`.
+
+## `FadeOut(float duration=0.3f,byte R = 0, byte G = 0, byte B = 0, byte A = 0, string note = "FadeOut()", int r = 255, int g = 200, int b = 128)`
+Fades out screen, this is a automatic function derivated from `FadeControl` which is why `FadeControl` isn't present here.
 
 Returns:
 * `Node` class of this type of node.
@@ -193,6 +209,7 @@ Optional Parameters:
 
 ### Example
 No example available for this function.
+
 ## `FailMission(int message, [ float failDelay = 2.0f, int flags = 0, string note = "", int r = 0, int g = 200, int b = 122)`
 Fails the mission.
 
@@ -213,6 +230,7 @@ Optional Parameters:
 `-- Let's say the variable "Player" is a actor and exists in your mission`                    
 `local playerIsDead = MISSION.CharacterHasDied(Player)`                    
 `playerIsDead.wireCollection.Add(MISSION.FailMission(0)) -- fail the mission`      
+
 ## `MissionComplete(bool nodelay=true,string note = "", int r = 0, int g = 200, int b = 122)`  
 Completes the mission, depending on your mission it can play part 1, 2, 3, etc. of your mission until it's complete.
 
@@ -245,17 +263,20 @@ Optional Parameters:
 * g        : The amount of green to the color of this definition.
 * b        : The amount of blue to the color of this definition.
 
+### Example
+No example available for this function.
+
 # Actor Functions          
 ## `CreateCharacter(float x, float y, float z, float angle, int role, string personality, int personalityId, int personalityIndex, float health, float felony, int weapon, float vulnerability, [ string note="", int flags = 131073, byte r = 0,byte g = 155,int b = 200)`
 Creates a actor of the type of Character.
 
 Returns:
-* `Node` class of this type of node.
+* `Actor` class of this type of node.
 * **Otherwise**: A error if arguments are invalid.
 
 Required Parameters:
-* x,y,z : The position of your character.
-* angle : The angle that your character is facing in degrees.
+* x,y,z : The position of this character.
+* angle : The angle that this character is facing in degrees.
 * personality : A string containing the name of the personality of this character.
 * personalityId : The personality ID of this character.
 * personalityIndex : The personality index of this character.
@@ -274,3 +295,30 @@ Optional Parameters:
 ### Example
 `-- Creates the player`                                  
 `local Player = MISSION.CreateCharacter(-1894.65, 1, -453.17, 0, 1, "Player", -1, -1, 1.0, 0.0, 0, 1.0)`
+
+## `CreateVehicle(float x, float y, float z, float angle, int vehicleId, int colorId, string note="", int flags = 302186497, float softness=1, float weight=1f, float fragility=1, int r = 0, int g = 200, int b = 122)`
+Creates a actor of the type of Vehicle.
+
+Returns:
+* `Actor` class of this type of node.
+* **Otherwise**: A error if arguments are invalid.
+
+Required Parameters:
+* x,y,z : The position of this vehicle.
+* angle : The angle that this vehicle is facing in degrees.
+* vehicleId : A number that represents the ID of a vehicle type.
+* colorId : the ID of the color of this vehicle.
+
+Optional Parameters:
+* note     : A note you want to add to this definition.
+* flags    : A number containing extra information for this definition.
+* softness : The weakness of this vehicle.
+* weight : The weight of this vehicle
+* fragility: Amount of how the parts of the vehicle comes to break easily.
+* r        : The amount of red to the color of this definition.
+* g        : The amount of green to the color of this definition.
+* b        : The amount of blue to the color of this definition.
+
+### Example
+`-- This example creates a Ford Bruiser in downtown.`                                 
+`local Vehicle = MISSION.CreateVehicle(-836.8671, 0.5190547, 1486.318, 0, 0x6, 0, "Vehicle")`
