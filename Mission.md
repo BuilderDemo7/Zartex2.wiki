@@ -13,7 +13,7 @@
 # Functions : `LuaMissionScript`
 List of functions for the class `LuaMissionScript` (`MISSION`) below, with some examples to let you knowing how to use it properly.
 
-## `CreateWireCollection(int nWires = 0)`
+## `CreateWireCollection` `(int nWires = 0)`
 This function allows you create a collection of wires (wire collection) to the mission data.    
          
 Returns:
