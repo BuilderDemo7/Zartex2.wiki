@@ -20,7 +20,7 @@ List of functions for the class `LuaMissionScript` (`MISSION`) below, with some 
 This function allows you create a collection of wires (wire collection) to the mission data.    
          
 Returns:
-* `CollectionOfWires` empty or containing empty nodes (depending in nWires).
+* [`CollectionOfWires`](https://github.com/BuilderDemo7/Zartex2/wiki/CollectionOfWires-Class) empty or containing empty nodes (depending in nWires).
 
 Optional Parameters:
 * nWires : number of wires you want to instantiate in the same collection of wires
@@ -32,7 +32,7 @@ No example available for this function.
 This function allows you create a collection of wires (wire collection) to the mission data.    
          
 Returns:
-* `Node` class of this type of node.
+* [`Node`](https://github.com/BuilderDemo7/Zartex2/wiki/Node-Class) class of this type of node.
 
 Optional Parameters:
 * note : A note you want to add to this definition.
@@ -51,7 +51,7 @@ This is applied when the first digit of your actor's flag is set to `0`.
 Pretty _useful_ for actors that can't be created by this flag.
 
 Returns:
-* `Node` class of this type of node.
+* [`Node`](https://github.com/BuilderDemo7/Zartex2/wiki/Node-Class) class of this type of node.
 * **Otherwise**: A error if the inputed actor is invalid.
 
 Required Parameters:
@@ -72,7 +72,7 @@ No example available for this function.
 Despawns an actor that is spawned in the game. this function is automatic, derivated from function [`ActorCreation`](https://github.com/BuilderDemo7/Zartex2/wiki/Mission/_edit#actorcreationactor-actor--int-activity1-int-flags0-string-note---int-r--0-int-g--200-int-b--122).
 
 Returns:
-* `Node` class of this type of node.
+* [`Node`](https://github.com/BuilderDemo7/Zartex2/wiki/Node-Class) class of this type of node.
 
 Required Parameters:
 * actor : The actor to spawn.
@@ -91,7 +91,7 @@ No example available for this function.
 A timer node that works like a thread sleep function
 
 Returns:
-* `Node` class of this type of node.
+* [`Node`](https://github.com/BuilderDemo7/Zartex2/wiki/Node-Class) class of this type of node.
 
 Required Parameters:
 * interval : The interval time of the timer (in seconds).
@@ -114,7 +114,7 @@ Optional Parameters:
 A disabled function to the game, if you want to debug text with this function you better use it in [Driv3r Xbox Press Demo](https://hiddenpalace.org/Driv3r_(Feb_5,_2004_prototype)).        
 
 Returns:
-* `Node` class of this type of node.
+* [`Node`](https://github.com/BuilderDemo7/Zartex2/wiki/Node-Class) class of this type of node.
 
 Required Parameters:
 * message : A string of the message you want to show in-game as a debug text.
@@ -135,7 +135,7 @@ Creates a node that displays a message to the player.
 The message must be a localised string ID.
 
 Returns:
-* `Node` class of this type of node.
+* [`Node`](https://github.com/BuilderDemo7/Zartex2/wiki/Node-Class) class of this type of node.
 
 Required Parameters:  
 * localisedStringId : A number representing the ID of a localised string.
@@ -157,7 +157,7 @@ Optional Parameters:
 Controls the type of music that is playing in-game.
 
 Returns:
-* `Node` class of this type of node.
+* [`Node`](https://github.com/BuilderDemo7/Zartex2/wiki/Node-Class) class of this type of node.
 
 Required Parameters:  
 * type : The type of music (0 = muted, 1 = normal, 2 = chase, 3 = fade).
@@ -178,7 +178,7 @@ Fades in screen, this is a automatic function derivated from `FadeControl` which
 **Counterpart**: [`FadeOut`](https://github.com/BuilderDemo7/Zartex2/wiki/Mission/_edit#fadeoutfloat-duration03fbyte-r--0-byte-g--0-byte-b--0-byte-a--0-string-note--fadeout-int-r--255-int-g--200-int-b--128)
 
 Returns:
-* `Node` class of this type of node.
+* [`Node`](https://github.com/BuilderDemo7/Zartex2/wiki/Node-Class) class of this type of node.
 
 Optional Parameters:
 * duration : The duration of the fade animation.
@@ -199,7 +199,7 @@ Fades out screen, this is a automatic function derivated from `FadeControl` whic
 **Counterpart**: [`FadeIn`](https://github.com/BuilderDemo7/Zartex2/wiki/Mission/_edit#fadeinfloat-duration03fbyte-r--0-byte-g--0-byte-b--0-byte-a--0-string-note--fadein-int-r--255-int-g--200-int-b--128)
 
 Returns:
-* `Node` class of this type of node.
+* [`Node`](https://github.com/BuilderDemo7/Zartex2/wiki/Node-Class) class of this type of node.
 
 Optional Parameters:
 * duration : The duration of the fade animation.
@@ -219,7 +219,7 @@ No example available for this function.
 Fails the mission.
 
 Returns:
-* `Node` class of this type of node.
+* [`Node`](https://github.com/BuilderDemo7/Zartex2/wiki/Node-Class) class of this type of node.
 
 Required Parameters:  
 * message : A number representing the ID of a localised string.
@@ -250,7 +250,7 @@ Optional Parameters:
 Controls the density of the police/pursuers in the game.
 
 Returns:
-* `Node` class of this type of node.
+* [`Node`](https://github.com/BuilderDemo7/Zartex2/wiki/Node-Class) class of this type of node.
 
 Required Parameters:
 * chasers : Number of max pursuers.
@@ -276,7 +276,7 @@ No example available for this function.
 Creates a actor of the type of Character.
 
 Returns:
-* `Actor` class of this type of node.
+* [`Actor`](https://github.com/BuilderDemo7/Zartex2/wiki/Actor-Class) class of this type of node.
 * **Otherwise**: A error if arguments are invalid.
 
 Required Parameters:
@@ -305,7 +305,7 @@ Optional Parameters:
 Creates a actor of the type of Vehicle.
 
 Returns:
-* `Actor` class of this type of node.
+* [`Actor`](https://github.com/BuilderDemo7/Zartex2/wiki/Actor-Class) class of this type of node.
 * **Otherwise**: A error if arguments are invalid.
 
 Required Parameters:
@@ -333,7 +333,7 @@ Creates a actor of the type of Character in a vehicle.
 **From**: [`CreateCharacter`](https://github.com/BuilderDemo7/Zartex2/wiki/Mission/_edit#createcharacterfloat-x-float-y-float-z-float-angle-int-role-string-personality-int-personalityid-int-personalityindex-float-health-float-felony-int-weapon-float-vulnerability--string-note-int-flags--131073-byte-r--0byte-g--155int-b--200)
 
 Returns:
-* `Actor` class of this type of node.
+* [`Actor`](https://github.com/BuilderDemo7/Zartex2/wiki/Actor-Class) class of this type of node.
 * **Otherwise**: A error if arguments are invalid.
 
 Required Parameters:
