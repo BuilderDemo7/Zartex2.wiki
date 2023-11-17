@@ -69,7 +69,7 @@ Optional Parameters:
 No example available for this function.
 
 ## `DestroyActor(Actor actor, [ int flags = 0, string note = "", int r = 0, int g = 200, int b = 122)`
-Despawns an actor that is spawned in the game. this function is automatic, derivated from function [`ActorCreation`](https://github.com/BuilderDemo7/Zartex2/wiki/Mission/_edit#actorcreationactor-actor--int-activity1-int-flags0-string-note---int-r--0-int-g--200-int-b--122).
+Despawns an actor that is spawned in the game. this function is automatic, derivated from function [`ActorCreation`](https://github.com/BuilderDemo7/Zartex2/wiki/Mission#actorcreationactor-actor--int-activity1-int-flags0-string-note---int-r--0-int-g--200-int-b--122).
 
 Returns:
 * [`Node`](https://github.com/BuilderDemo7/Zartex2/wiki/Node-Class) class of this type of node.
