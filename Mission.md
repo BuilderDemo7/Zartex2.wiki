@@ -8,9 +8,10 @@ and this class share A LOT of methods, so if you want to learn how to use them f
 
 # Classes
 * `LuaMissionScript` (`MISSION`)
-* `Actor` : A **actor** in actor definitions
-* `Node`  : A **logic node** in node definitions
-* `CollectionOfWires` : **Wire collection** containing wire nodes
+* [`Actor`](https://github.com/BuilderDemo7/Zartex2/wiki/Actor-Class) : A **actor** in actor definitions
+* [`Node`](https://github.com/BuilderDemo7/Zartex2/wiki/Node-Class)  : A **logic node** in node definitions
+* [`CollectionOfWires`](https://github.com/BuilderDemo7/Zartex2/wiki/CollectionOfWires-Class) : **Wire collection** containing wire nodes
+* [`MissionSummary`](https://github.com/BuilderDemo7/Zartex2/wiki/MissionSummary-Class) (`MISSION.missionSummary`)
 
 # Main Functions
 List of functions for the class `LuaMissionScript` (`MISSION`) below, with some examples to let you knowing how to use it properly.
