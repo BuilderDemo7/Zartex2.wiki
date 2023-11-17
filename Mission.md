@@ -175,7 +175,7 @@ Optional Parameters:
 
 ## `FadeIn(float duration=0.3f,byte R = 0, byte G = 0, byte B = 0, byte A = 0, string note = "FadeIn()", int r = 255, int g = 200, int b = 128)`
 Fades in screen, this is a automatic function derivated from `FadeControl` which is why `FadeControl` isn't present here.                          
-**Counterpart**: [`FadeOut`](https://github.com/BuilderDemo7/Zartex2/wiki/Mission/_edit#fadeoutfloat-duration03fbyte-r--0-byte-g--0-byte-b--0-byte-a--0-string-note--fadeout-int-r--255-int-g--200-int-b--128)
+**Counterpart**: [`FadeOut`](https://github.com/BuilderDemo7/Zartex2/wiki/Mission#fadeoutfloat-duration03fbyte-r--0-byte-g--0-byte-b--0-byte-a--0-string-note--fadeout-int-r--255-int-g--200-int-b--128)
 
 Returns:
 * [`Node`](https://github.com/BuilderDemo7/Zartex2/wiki/Node-Class) class of this type of node.
@@ -196,7 +196,7 @@ No example available for this function.
 
 ## `FadeOut(float duration=0.3f,byte R = 0, byte G = 0, byte B = 0, byte A = 0, string note = "FadeOut()", int r = 255, int g = 200, int b = 128)`
 Fades out screen, this is a automatic function derivated from `FadeControl` which is why `FadeControl` isn't present here.                          
-**Counterpart**: [`FadeIn`](https://github.com/BuilderDemo7/Zartex2/wiki/Mission/_edit#fadeinfloat-duration03fbyte-r--0-byte-g--0-byte-b--0-byte-a--0-string-note--fadein-int-r--255-int-g--200-int-b--128)
+**Counterpart**: [`FadeIn`](https://github.com/BuilderDemo7/Zartex2/wiki/Mission#fadeinfloat-duration03fbyte-r--0-byte-g--0-byte-b--0-byte-a--0-string-note--fadein-int-r--255-int-g--200-int-b--128)
 
 Returns:
 * [`Node`](https://github.com/BuilderDemo7/Zartex2/wiki/Node-Class) class of this type of node.
