@@ -8,7 +8,7 @@ It contains the summary data of the mission like traffic density, city type, etc
 `float Y` - The **Y** axis of start position.                               
 `string Level` - A string indicating **the name of the level that this mission is currently passing at**. (list of level names can be seen below)                        
 # Level Names
-Level names for the string `MissionSummary.Level` in chronologic order:
+Valid level names for the string `MissionSummary.Level` in chronologic order:
 1. **Miami_Day**
 2. **Miami_Night**
 3. **Nice_Day**
