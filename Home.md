@@ -1,5 +1,8 @@
 # Intro
-Welcome to the Zartex 2.0 Lua Scripting wiki! first. What is **Lua**?
+Welcome to the Zartex 2.0 Lua Scripting wiki!                 
+The wiki is still underconstruction so expect missing functions, classes and methods around.
+
+What is **Lua**?
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Lua-Logo.svg/100px-Lua-Logo.svg.png)
 
