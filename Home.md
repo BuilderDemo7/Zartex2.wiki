@@ -2,11 +2,11 @@
 Welcome to the Zartex 2.0 Lua Scripting wiki!                 
 The wiki is still underconstruction so expect missing functions, classes and methods around.
 
-What is **Lua**?
+- *What is **Lua**?*
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Lua-Logo.svg/100px-Lua-Logo.svg.png)
 
-**Lua** is a powerful, efficient, lightweight, embeddable scripting language. It supports procedural programming, object-oriented programming, functional programming, data-driven programming, and data description.
+_**Lua** is a powerful, efficient, lightweight, embeddable scripting language. It supports procedural programming, object-oriented programming, functional programming, data-driven programming, and data description._
 
 # The Beginning
 To begin starting to make Lua missions for Driv3r, you're gonna need the latest Zartex 2.0 release.
