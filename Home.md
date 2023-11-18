@@ -28,5 +28,5 @@ Let's start with our logic start:
 
 ## Driv3r Lua Operation
 Once you're all done scripting your Lua mission script open Zartex 2.0;             
-Go to **File >> Import Lua Script** (but remember to open a .mpc file as base first)              
+Go to **File >> Import Lua Script >> Driv3r Lua** (but remember to open a .mpc file as base first)              
 Select your file and have fun! any errors will be displayed if the file is invalid so make sure to fix them first.
