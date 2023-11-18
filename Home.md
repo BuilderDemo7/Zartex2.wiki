@@ -8,6 +8,9 @@ The wiki is still underconstruction so expect missing functions, classes and met
 
 _**Lua** is a powerful, efficient, lightweight, embeddable scripting language. It supports procedural programming, object-oriented programming, functional programming, data-driven programming, and data description._
 
+- *Why **Lua**?*
+**Lua** is a lightweight programming language and can be widely used between codes imported from other programming languages ​​easily through a Just-In-Time (JIT) compiler.
+
 # The Beginning
 To begin starting to make Lua missions for Driv3r, you're gonna need the latest Zartex 2.0 release.
 
