@@ -6,7 +6,7 @@ and this class share A LOT of methods, so if you want to learn how to use them f
 `missionData` (READ-ONLY) - A userdata that contains mission data.           
 `missionSummary` - A userdata containing summary data of the mission.        
 
-# Classes From Driv3r Lua
+# Shared Classes
 * `LuaMissionScript` (`MISSION`)
 * [`Actor`](https://github.com/BuilderDemo7/Zartex2/wiki/Actor-Class) : A **actor** in actor definitions
 * [`Node`](https://github.com/BuilderDemo7/Zartex2/wiki/Node-Class)  : A **logic node** in node definitions
