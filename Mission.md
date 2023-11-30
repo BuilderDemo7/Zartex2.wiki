@@ -30,7 +30,7 @@ Optional Parameters:
 * nWires : number of wires you want to instantiate in the same collection of wires
 
 ### Example
-No example available for this function.
+`MISSION.LogicStart("Example Sample - Custom Collection of Wires").wireCollection = MISSION.CreateWireCollection()`
 
 ## `LogicStart(string note = "", int r = 0, int g = 200, int b = 122)`
 This node is fired when the game has loaded the mission,                            
