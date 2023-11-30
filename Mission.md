@@ -418,7 +418,7 @@ Optional Parameters:
 No example available for this function.
 
 ## `CreateObjectiveIconAttachedTo(Actor actor, [ int height = 1, int maxAdaptiveHeight = 0, int type = 0, bool canGoUp = true, string note = "", int r = 255, int g = 200, int b = 122)`
-Creates a objective icon attached to an valid actor in your minimap. This function is derivated from [`CreateObjectiveIcon`]()                         
+Creates a objective icon attached to an valid actor in your minimap. This function is derivated from [`CreateObjectiveIcon`](https://github.com/BuilderDemo7/Zartex2/wiki/Mission#createobjectiveiconfloat-x-float-y-float-z--int-height--1-int-maxadaptiveheight--0-int-type--0-bool-cangoup--true-string-note---int-r--255-int-g--200-int-b--122)                         
 **NOTE**: Use [`ActorCreation()`](https://github.com/BuilderDemo7/Zartex2/wiki/Mission#actorcreationactor-actor--int-activity1-int-flags0-string-note---int-r--0-int-g--200-int-b--122) to spawn actors of this type.                     
 
 Returns:
