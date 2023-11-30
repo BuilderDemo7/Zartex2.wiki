@@ -370,6 +370,7 @@ Optional Parameters:
 `local Player = MISSION.CreateCharacterInVehicle(Vehicle, 0, 1, "Player", -1, -1, 1.0, 0.0, 0, 1.0,      -0.1, -0.1, 0.1, 1)`
 
 ## `CreateCollectable(float x, float y, float z, int type, int clips, [ float rotation = 0, string note = "", int flags = 1, byte r = 200, byte g = 0, int b = 255)`
+Creates a collectable, a item that you can collect in the game.
 
 Returns:
 * [`Actor`](https://github.com/BuilderDemo7/Zartex2/wiki/Actor-Class) class of this type of node.
@@ -390,3 +391,53 @@ Optional Parameters:
 ### Example
 `-- The example creates a machine gun like if it was lying down in the ground.`                     
 `local machineGun = CreateCollectable(0,0,0, COLLECTABLE_MG, math.rad(90), "Machine Gun")`
+
+## `CreateObjectiveIcon(float x, float y, float z, [ int height = 1, int maxAdaptiveHeight = 0, int type = 0, bool canGoUp = true, string note = "", int r = 255, int g = 200, int b = 122)` 
+Creates a objective icon in your minimap.                          
+**NOTE**: Use [`ActorCreation()`](https://github.com/BuilderDemo7/Zartex2/wiki/Mission#actorcreationactor-actor--int-activity1-int-flags0-string-note---int-r--0-int-g--200-int-b--122) to spawn actors of this type.                     
+
+Returns:
+* [`Actor`](https://github.com/BuilderDemo7/Zartex2/wiki/Actor-Class) class of this type of node.
+* **Otherwise**: A error if arguments are invalid.
+
+Required Parameters:
+* x,y,z : The coordinates to spawn this objective icon.
+
+Optional Parameters:
+* height : The minimum height that this objective arrow can go from.
+* maxAdaptiveHeight : The maximum height the objective arrow can go to.
+* type : The type of objective icon.
+* canGoUp : A boolean if the objective arrow can go up depending of the distance of the player.
+* note     : A note you want to add to this definition.
+* flags    : A number containing extra information for this definition.
+* r        : The amount of red to the color of this definition.
+* g        : The amount of green to the color of this definition.
+* b        : The amount of blue to the color of this definition.
+
+### Example
+No example available for this function.
+
+## `CreateObjectiveIconAttachedTo(Actor actor, [ int height = 1, int maxAdaptiveHeight = 0, int type = 0, bool canGoUp = true, string note = "", int r = 255, int g = 200, int b = 122)`
+Creates a objective icon attached to an valid actor in your minimap. This function is derivated from [`CreateObjectiveIcon`]()                         
+**NOTE**: Use [`ActorCreation()`](https://github.com/BuilderDemo7/Zartex2/wiki/Mission#actorcreationactor-actor--int-activity1-int-flags0-string-note---int-r--0-int-g--200-int-b--122) to spawn actors of this type.                     
+
+Returns:
+* [`Actor`](https://github.com/BuilderDemo7/Zartex2/wiki/Actor-Class) class of this type of node.
+* **Otherwise**: A error if arguments are invalid.
+
+Required Parameters:
+* actor : The actor this objective icon is attached to.
+
+Optional Parameters:
+* height : The minimum height that this objective arrow can go from.
+* maxAdaptiveHeight : The maximum height the objective arrow can go to.
+* type : The type of objective icon.
+* canGoUp : A boolean if the objective arrow can go up depending of the distance of the player.
+* note     : A note you want to add to this definition.
+* flags    : A number containing extra information for this definition.
+* r        : The amount of red to the color of this definition.
+* g        : The amount of green to the color of this definition.
+* b        : The amount of blue to the color of this definition.
+
+### Example
+No example available for this function.
