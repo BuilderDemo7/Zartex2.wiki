@@ -67,11 +67,11 @@ Optional Parameters:
 * b        : The amount of blue to the color of this definition.
 
 ### Example
-`-- Let's say we have UnspawnedActor as our target actor`
-`-- And that this actor's first digit of the flags property is set to '0'´
-`local LogicStart = MISSION.LogicStart("Example Sample - Actor Creation")`
-`-- Creates the actor that hasn't been spawned by the game yet.` 
-`LogicStart.wireCollection.Add(MISSION.ActorCreation(UnspawnedActor))`   
+`-- Let's say we have UnspawnedActor as our target actor`                                        
+`-- And that this actor's first digit of the flags property is set to '0'´                                   
+`local LogicStart = MISSION.LogicStart("Example Sample - Actor Creation")`                                         
+`-- Creates the actor that hasn't been spawned by the game yet.`                                       
+`LogicStart.wireCollection.Add(MISSION.ActorCreation(UnspawnedActor))`                                  
 
 ## `DestroyActor(Actor actor, [ int flags = 0, string note = "", int r = 0, int g = 200, int b = 122)`
 Despawns an actor that is spawned in the game. this function is automatic, derivated from function [`ActorCreation`](https://github.com/BuilderDemo7/Zartex2/wiki/Mission#actorcreationactor-actor--int-activity1-int-flags0-string-note---int-r--0-int-g--200-int-b--122).
