@@ -7,6 +7,8 @@ and this class share A LOT of methods, so if you want to learn how to use them f
 `missionSummary` - A userdata containing summary data of the mission.        
 
 # Shared Classes
+No Mission Objects are included, just actors that are adapted with automatic Mission Objects through the Lua compiler.
+
 * `LuaMissionScript` (`MISSION`)
 * [`Actor`](https://github.com/BuilderDemo7/Zartex2/wiki/Actor-Class) : A **actor** in actor definitions
 * [`Node`](https://github.com/BuilderDemo7/Zartex2/wiki/Node-Class)  : A **logic node** in node definitions
@@ -14,7 +16,9 @@ and this class share A LOT of methods, so if you want to learn how to use them f
 * [`MissionSummary`](https://github.com/BuilderDemo7/Zartex2/wiki/MissionSummary-Class) (`MISSION.missionSummary`)
 
 # Main Functions
-List of functions for the class `LuaMissionScript` (`MISSION`) below, with some examples to let you knowing how to use it properly.
+List of functions for the class `LuaMissionScript` (`MISSION`) below, with some examples to let you knowing how to use it properly.                         
+All these functions might create internally and return a [`Node`](https://github.com/BuilderDemo7/Zartex2/wiki/Node-Class) of the type of the created node,                   
+Otherwise a error if invalid arguments were inputed.
 
 ## `CreateWireCollection(int nWires = 0)`
 This function allows you create a collection of wires (wire collection) to the mission data.    
