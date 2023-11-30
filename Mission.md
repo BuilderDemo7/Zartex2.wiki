@@ -68,7 +68,7 @@ Optional Parameters:
 
 ### Example
 `-- Let's say we have UnspawnedActor as our target actor`                                        
-`-- And that this actor's first digit of the flags property is set to '0'´                                   
+`-- And that this actor's first digit of the flags property is set to 0`                                   
 `local LogicStart = MISSION.LogicStart("Example Sample - Actor Creation")`                                         
 `-- Creates the actor that hasn't been spawned by the game yet.`                                       
 `LogicStart.wireCollection.Add(MISSION.ActorCreation(UnspawnedActor))`                                  
