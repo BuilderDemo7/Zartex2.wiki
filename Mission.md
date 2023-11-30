@@ -364,3 +364,25 @@ Optional Parameters:
 `-- Creates the player in a Ford Bruiser with a generic seat offset.`                    
 `local Vehicle = MISSION.CreateVehicle(-836.8671, 0.5190547, 1486.318, 0, 0x6, 0, "Vehicle")`              
 `local Player = MISSION.CreateCharacterInVehicle(Vehicle, 0, 1, "Player", -1, -1, 1.0, 0.0, 0, 1.0,      -0.1, -0.1, 0.1, 1)`
+
+## `CreateCollectable(float x, float y, float z, int type, int clips, [ float rotation = 0, string note = "", int flags = 1, byte r = 200, byte g = 0, int b = 255)`
+
+Returns:
+* [`Actor`](https://github.com/BuilderDemo7/Zartex2/wiki/Actor-Class) class of this type of node.
+* **Otherwise**: A error if arguments are invalid.
+
+Required Parameters:
+* x,y,z : The coordinates to spawn this collectable.
+* type : A number to the type of this collectable, a list of collectable types can be seen [here](https://github.com/BuilderDemo7/Zartex2/wiki/Collectables).
+
+Optional Parameters:
+* rotation : The pitch axis of this collectable in radians, you can convert degrees to radians via [`math.rad(deg)`](https://www.lua.org/pil/18.html)
+* note     : A note you want to add to this definition.
+* flags    : A number containing extra information for this definition.
+* r        : The amount of red to the color of this definition.
+* g        : The amount of green to the color of this definition.
+* b        : The amount of blue to the color of this definition.
+
+### Example
+`-- The example creates a machine gun like if it was lying down in the ground.`                     
+`local machineGun = CreateCollectable(0,0,0, COLLECTABLE_MG, math.rad(90), "Machine Gun")`
