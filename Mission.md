@@ -29,7 +29,8 @@ Optional Parameters:
 No example available for this function.
 
 ## `LogicStart(string note = "", int r = 0, int g = 200, int b = 122)`
-This function allows you create a collection of wires (wire collection) to the mission data.    
+This node is fired when the game has loaded the mission,                            
+Basically a initialization node.
          
 Returns:
 * [`Node`](https://github.com/BuilderDemo7/Zartex2/wiki/Node-Class) class of this type of node.
@@ -47,8 +48,8 @@ Optional Parameters:
  
 ## `ActorCreation(Actor actor, [ int activity=1, int flags=0, string note = "", int r = 0, int g = 200, int b = 122)`
 Spawns a actor in the actor list that hasn't spawned yet,           
-This is applied when the first digit of your actor's flag is set to `0`.     
-Pretty _useful_ for actors that can't be created by this flag.
+This is applied when the first digit of your actor's flag is set to `1`.     
+Pretty _useful_ for actors that can't be created by this flag or mostly used when you want to make actors spawn in a specific point.
 
 Returns:
 * [`Node`](https://github.com/BuilderDemo7/Zartex2/wiki/Node-Class) class of this type of node.
@@ -66,7 +67,11 @@ Optional Parameters:
 * b        : The amount of blue to the color of this definition.
 
 ### Example
-No example available for this function.
+`-- Let's say we have UnspawnedActor as our target actor`
+`-- And that this actor's first digit of the flags property is set to '0'´
+`local LogicStart = MISSION.LogicStart("Example Sample - Actor Creation")`
+`-- Creates the actor that hasn't been spawned by the game yet.` 
+`LogicStart.wireCollection.Add(MISSION.ActorCreation(UnspawnedActor))`   
 
 ## `DestroyActor(Actor actor, [ int flags = 0, string note = "", int r = 0, int g = 200, int b = 122)`
 Despawns an actor that is spawned in the game. this function is automatic, derivated from function [`ActorCreation`](https://github.com/BuilderDemo7/Zartex2/wiki/Mission#actorcreationactor-actor--int-activity1-int-flags0-string-note---int-r--0-int-g--200-int-b--122).
@@ -85,7 +90,7 @@ Optional Parameters:
 * b        : The amount of blue to the color of this definition.
 
 ### Example
-No example available for this function.
+No example available for this function.   
 
 ## `Timer(float interval, [ int flags = 1,string note = "", int r = 155, int g = 55, int b = 0)`
 A timer node that works like a thread sleep function
