@@ -280,6 +280,30 @@ Optional Parameters:
 ### Example
 No example available for this function.
 
+## `CivilianTrafficControl(float pingInRadius = 130, float pingOutRadius = 135, int density = 0, int parkedCarDensity = 0, int attractorParkedCarDensity = -3, int flags = 65536, string note = "", int r = 0, int g = 200, int b = 122)`
+Controls the density of civilians who are driving in traffic.
+
+Returns:
+* [`Node`](https://github.com/BuilderDemo7/Zartex2/wiki/Node-Class) class of this type of node.
+
+Required Parameters:
+There are no required parameters for this function.
+
+Optional Parameters:
+* pingInRadius              : The distance where the civilians will spawn.
+* pingOutRadius             : The distance where the civilians will despawn.
+* density                   : The density type you want to control. 
+* parkedCarDensity          : The parked cars density type you want to control. 
+* attractorParkedCarDensity : The attractor parked cars density type you want to control. 
+* flags                     : A number containing extra information for this definition.
+* note                      : A note you want to add to this definition.
+* r                         : The amount of red to the color of this definition.
+* g                         : The amount of green to the color of this definition.
+* b                         : The amount of blue to the color of this definition.
+
+### Example
+No example available for this function.
+
 # Actor Instantiating Functions          
 ## `CreateCharacter(float x, float y, float z, float angle, int role, string personality, int personalityId, int personalityIndex, float health, float felony, int weapon, float vulnerability, [ string note="", int flags = 131073, byte r = 0,byte g = 155,int b = 200)`
 Creates a actor of the type of Character.
@@ -310,7 +334,7 @@ Optional Parameters:
 `-- Creates the player`                                  
 `local Player = MISSION.CreateCharacter(-1894.65, 1, -453.17, 0, 1, "Player", -1, -1, 1.0, 0.0, 0, 1.0)`
 
-## `CreateVehicle(float x, float y, float z, float angle, int vehicleId, int colorId, string note="", int flags = 302186497, float softness=1, float weight=1f, float fragility=1, int r = 0, int g = 200, int b = 122)`
+## `CreateVehicle(float x, float y, float z, float angle, int vehicleId, int colorId, [ string note="", int flags = 302186497, float damage = 0, float softness=1, float weight=1f, float fragility=1, int r = 0, int g = 200, int b = 122)`
 Creates a actor of the type of Vehicle.
 
 Returns:
@@ -326,6 +350,7 @@ Required Parameters:
 Optional Parameters:
 * note     : A note you want to add to this definition.
 * flags    : A number containing extra information for this definition.
+* damage   : A number from 0 to 1 defining the damage of this vehicle. (basically a percentage)
 * softness : The weakness of this vehicle.
 * weight : The weight of this vehicle
 * fragility: Amount of how the parts of the vehicle comes to break easily.
