@@ -1,6 +1,6 @@
 Global variables pre-compiled for the Lua interpreter (applied for Driv3r Lua only)    
 # No category
-`VehicleType` - A enumeration for all vehicle types (a static class internally).                                                          
+[`VehicleType`](https://github.com/BuilderDemo7/Zartex2/wiki/VehicleType) - A enumeration for all vehicle types (a static class internally).                                                          
 # Collectables
 See [Collectables](https://github.com/BuilderDemo7/Zartex2/wiki/Collectables).                          
 # Vehicle Flags
