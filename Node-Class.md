@@ -4,7 +4,7 @@ this page shows accessable keys and methods in this class.
 ## Memebers
 * `TypeId`: The type of this node.                                  
 * `Flags`: The set of flags of special settings.                   
-* A [`CollectionOfWires`](https://github.com/BuilderDemo7/Zartex2/wiki/CollectionOfWires-Class) containing wire collection data: `CollectionOfWires wireCollection`
+* `WireCollection`: A [`CollectionOfWires`](https://github.com/BuilderDemo7/Zartex2/wiki/CollectionOfWires-Class) containing wire collection data.
 ## Methods
 Set a property's value of various property types.
 Can be mostly used by experts if they plan into actually do any new stuff.
