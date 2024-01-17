@@ -4,6 +4,7 @@ Not all vehicle types are going to show here
 
 # Vehicle Types
 ## Global
+Applied to all cities.                               
 `RigTruck` (0x13) - Packer Big Daddy                                    
 `RigTrailer` (0x14) - Packer Big Daddy Trailer   
 ### Special                                     
