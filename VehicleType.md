@@ -28,7 +28,7 @@ Applied to all cities.
 `Gokart` (0x2B) - Go-kart              
 `Cobra` (0x42) - Velocity Turbo                   
 `GT40` (0x50) - TT Cuatro Superpower   
-### Utility     
+### Transport             
 `ChevyVan` (0x17) - Scout Cargo Van                        
 `Dumpster` (0x24) - Packer Transport       
 ### Service
@@ -43,4 +43,29 @@ Applied to all cities.
 `Scarab` (0x2D) - Cigarette 38 Top Gun                 
 `Miami_Cruiser_Boat` (0x2E) - Sea-King Cormorant                    
 `Miami_Small_Boat` (0x2F) - Surf Craft                       
-`Miami_Cop_Boat` (0x59) - Miami Dade Police Boat                  
+`Miami_Cop_Boat` (0x59) - Miami Dade Police Boat         
+## Nice
+### 4 Doors
+`BMW_Alpina` (0x32) - Le Compact Taxicab
+`CitroenZX` (0x5C) - Vitesse Moyenne 94LE     
+### 2 Doors
+`Panda` (0x11) - Le Compact Rapporter
+`Reanult_5` (0x3E) - Le Chariot Cinq                                        
+### Service
+`RenaultVan` (0x34) - Le Chariot Transport 6                
+`RenaultVanPickup` (0x35) - Le Chariot Klein                 
+`CopCar_Nice` (0x38) - Vitesse Moyenne 94 Police                  
+`Nice_Bus` (0x3A) - Le Autobus    
+`Nice_Taxi` (0x3D) - Taxi V-8
+### Transport
+`Nice_Van` (0x3B) - Lastwagon Kasten 
+`Nice_Truck` (0x3C) - Dolva 8M8         
+`CamperVan` (0x41) - Camper Van  
+### Utility
+`Forklift` (0x36) - Forklift
+### Sport Cars
+`Jaguar` (0x33) - Dagger Type-T
+`MercSL500` - (0x5E) - Prontezza Brezza
+### Motobikes
+`Nice_SportsBike` (0x43) - Sun Runner
+`Nice_Moped` (0x44) - Moped
