@@ -6,7 +6,7 @@ It contains the summary data of the mission like traffic density, city type, etc
 `short LocaleId` - The ID of the file containing **localised strings**.                      
 `float X` - The **X** axis of start position.                         
 `float Y` - The **Y** axis of start position.                               
-`string Level` - A string indicating **the name of the level that this mission is currently passing at**. (list of level names can be seen below)                        
+`string Level` - A string indicating **the name of the level that this mission is currently based at**. (list of level names can be seen below)                        
 ## Level Names
 Valid level names for the string `MissionSummary.Level` in chronologic order:
 1. **Miami_Day**
