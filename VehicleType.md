@@ -45,27 +45,27 @@ Applied to all cities.
 `Miami_Small_Boat` (0x2F) - Surf Craft                       
 `Miami_Cop_Boat` (0x59) - Miami Dade Police Boat         
 ## Nice
-### 4 Doors
-`BMW_Alpina` (0x32) - Le Compact Taxicab
-`CitroenZX` (0x5C) - Vitesse Moyenne 94LE     
+### 4 Doors                        
+`BMW_Alpina` (0x32) - Le Compact Taxicab                                      
+`CitroenZX` (0x5C) - Vitesse Moyenne 94LE                                                       
 ### 2 Doors
-`Panda` (0x11) - Le Compact Rapporter
-`Reanult_5` (0x3E) - Le Chariot Cinq                                        
+`Panda` (0x11) - Le Compact Rapporter                                               
+`Reanult_5` (0x3E) - Le Chariot Cinq                                                                                
 ### Service
-`RenaultVan` (0x34) - Le Chariot Transport 6                
-`RenaultVanPickup` (0x35) - Le Chariot Klein                 
-`CopCar_Nice` (0x38) - Vitesse Moyenne 94 Police                  
-`Nice_Bus` (0x3A) - Le Autobus    
-`Nice_Taxi` (0x3D) - Taxi V-8
+`RenaultVan` (0x34) - Le Chariot Transport 6                               
+`RenaultVanPickup` (0x35) - Le Chariot Klein                         
+`CopCar_Nice` (0x38) - Vitesse Moyenne 94 Police                       
+`Nice_Bus` (0x3A) - Le Autobus                   
+`Nice_Taxi` (0x3D) - Taxi V-8                   
 ### Transport
-`Nice_Van` (0x3B) - Lastwagon Kasten 
-`Nice_Truck` (0x3C) - Dolva 8M8         
-`CamperVan` (0x41) - Camper Van  
+`Nice_Van` (0x3B) - Lastwagon Kasten                
+`Nice_Truck` (0x3C) - Dolva 8M8                           
+`CamperVan` (0x41) - Camper Van                   
 ### Utility
-`Forklift` (0x36) - Forklift
+`Forklift` (0x36) - Forklift                      
 ### Sport Cars
-`Jaguar` (0x33) - Dagger Type-T
-`MercSL500` - (0x5E) - Prontezza Brezza
+`Jaguar` (0x33) - Dagger Type-T                       
+`MercSL500` - (0x5E) - Prontezza Brezza                     
 ### Motobikes
-`Nice_SportsBike` (0x43) - Sun Runner
-`Nice_Moped` (0x44) - Moped
+`Nice_SportsBike` (0x43) - Sun Runner                       
+`Nice_Moped` (0x44) - Moped                        
