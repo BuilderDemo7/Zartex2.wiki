@@ -2,7 +2,7 @@
 `Node` class is a class made for storing `NodeDefinition` data adapted for Lua,         
 this page shows accessable keys and methods in this class.
 ## Memebers
-* `TypeId`: The type of this actor.                                  
+* `TypeId`: The type of this node.                                  
 * `Flags`: The set of flags of special settings.                   
 * A [`CollectionOfWires`](https://github.com/BuilderDemo7/Zartex2/wiki/CollectionOfWires-Class) containing wire collection data: `CollectionOfWires wireCollection`
 ## Methods
