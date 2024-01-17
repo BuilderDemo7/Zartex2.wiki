@@ -3,7 +3,7 @@
 and this class share A LOT of methods, so if you want to learn how to use them faster use these examples [here](https://github.com/BuilderDemo7/Zartex2/tree/main/Scripts).
 
 # Keys                     
-`missionData` (READ-ONLY) - A userdata that contains mission data.           
+`missionData` (PROTECTED) - A userdata that contains mission data.           
 `missionSummary` - A userdata containing summary data of the mission.        
 
 # Shared Classes
