@@ -53,13 +53,13 @@ Applied to all cities.
 ### 2 Doors
 `Panda` (0x11) - Le Compact Rapporter                                                                            
 `Reanult_5` (0x3E) - Le Chariot Cinq                                                                                                                
-### Service
-`RenaultVan` (0x34) - Le Chariot Transport 6                                                               
-`RenaultVanPickup` (0x35) - Le Chariot Klein                                                  
+### Service                                 
 `CopCar_Nice` (0x38) - Vitesse Moyenne 94 Police                                            
 `Nice_Bus` (0x3A) - Le Autobus                                      
 `Nice_Taxi` (0x3D) - Taxi V-8                                               
 ### Transport
+`RenaultVan` (0x34) - Le Chariot Transport 6                                                               
+`RenaultVanPickup` (0x35) - Le Chariot Klein                 
 `Nice_Van` (0x3B) - Lastwagon Kasten                                  
 `Nice_Truck` (0x3C) - Dolva 8M8                                                       
 `CamperVan` (0x41) - Camper Van                                      
