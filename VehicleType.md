@@ -66,7 +66,7 @@ Applied to all cities.
 ### Utility
 `Forklift` (0x36) - Forklift                                              
 ### Sport Cars
-`AstonMartin` (0x37) - Conquest Motors Dominance
+`AstonMartin` (0x37) - Conquest Motors Dominance                                         
 `Countach` (0x0D) - Benissimo 74 Turbo                     
 `Bora` (0x10) - Prontezza Freddo                      
 `Jaguar` (0x33) - Dagger Type-T                                  
