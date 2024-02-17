@@ -14,7 +14,7 @@ Can be mostly used by experts if they plan into actually do any new stuff.
 * Text file property: `void SetPropertyValue(int id, short index, short value)`
 * Actor property: `void SetPropertyValue(int id, Actor actor)`                       
 ### Get property value
-* `double GetPropertyValue(int id)`                                                          
+* `(dynamic return value) GetPropertyValue(int id)`                                                          
 _NOTE: Only supports only float, integer and actor property types at the moment_                                         
 Returns nil or a number that can match a float, integer and actor ID value.                                                                   
 ### Color
