@@ -17,6 +17,7 @@ Can be mostly used by experts if they plan into actually do any new stuff.
 * `(dynamic return value) GetPropertyValue(int id)`                                                          
 _NOTE: Only supports only float, integer and actor property types at the moment_                                         
 _REMINDER: Somate the returned actor ID by 1 before using `MISSION.GetActorById(int id)`_                                            
+                                                          
 Returns nil or a number that can match a float, integer and actor ID value.                                                                   
 ### Color
 * Change color: `SetColor(byte r, byte g, byte b, [ byte a = 255)`
