@@ -30,7 +30,9 @@ Optional Parameters:
 * nWires : number of wires you want to instantiate in the same collection of wires
 
 ### Example
-`MISSION.LogicStart("Example Sample - Custom Collection of Wires").wireCollection = MISSION.CreateWireCollection()`
+```lua
+MISSION.LogicStart("Example Sample - Custom Collection of Wires").wireCollection = MISSION.CreateWireCollection()
+```
 
 ## `LogicStart(string note = "", int r = 0, int g = 200, int b = 122)`
 This node is fired when the game has loaded the mission,                            
@@ -71,11 +73,14 @@ Optional Parameters:
 * b        : The amount of blue to the color of this definition.
 
 ### Example
-`-- Let's say we have UnspawnedActor as our target actor`                                        
-`-- And that this actor's first digit of the flags property is set to 0`                                   
-`local LogicStart = MISSION.LogicStart("Example Sample - Actor Creation")`                                         
-`-- Creates the actor that hasn't been spawned by the game yet.`                                       
-`LogicStart.wireCollection.Add(MISSION.ActorCreation(UnspawnedActor))`                                  
+The example below spawns an actor that wasn't initially spawned yet.
+```lua
+-- Let's say we have UnspawnedActor as our target actor                                        
+-- And that this actor's first digit of the flags property is set to 0                                   
+local LogicStart = MISSION.LogicStart("Example Sample - Actor Creation")                                         
+-- Creates the actor that hasn't been spawned by the game yet.                                       
+LogicStart.wireCollection.Add(MISSION.ActorCreation(UnspawnedActor))
+```                                  
 
 ## `DestroyActor(Actor actor, [ int flags = 0, string note = "", int r = 0, int g = 200, int b = 122)`
 Despawns an actor that is spawned in the game. this function is automatic, derivated from function [`ActorCreation`](https://github.com/BuilderDemo7/Zartex2/wiki/Mission#actorcreationactor-actor--int-activity1-int-flags0-string-note---int-r--0-int-g--200-int-b--122).
@@ -113,11 +118,13 @@ Optional Parameters:
 * b     : The amount of blue to the color of this definition.
 
 ### Example
-`local LogicStart = MISSION.LogicStart("Example Sample - Timer")`                                 
-`local Timer = MISSION.Timer(4.5) -- 4 seconds and 500 miliseconds timer`                                 
-`LogicStart.wireCollection.Add(Timer) -- adds it's functionality to the logic start`                   
-`-- displays a message to the player`                      
-`Timer.wireCollection.Add(MISSION.DisplayMessage(0,5))`   
+```lua
+local LogicStart = MISSION.LogicStart("Example Sample - Timer")                                 
+local Timer = MISSION.Timer(4.5) -- 4 seconds and 500 miliseconds timer                                 
+LogicStart.wireCollection.Add(Timer) -- adds it's functionality to the logic start                   
+-- displays a message to the player                      
+Timer.wireCollection.Add(MISSION.DisplayMessage(0,5))
+```   
         
 ## `DebugText(string message, [ int flags = 1, string note = "", int r = 155, int g = 55, int b = 0)`
 A disabled function to the game, if you want to debug text with this function you better use it in [Driv3r Xbox Press Demo](https://hiddenpalace.org/Driv3r_(Feb_5,_2004_prototype)).        
@@ -136,8 +143,10 @@ Optional Parameters:
 * b     : The amount of blue to the color of this definition.
 
 ### Example
-`local LogicStart = MISSION.LogicStart("Example Sample - DebugText")`                                           
-`LogicStart.wireCollection.Add(MISSION.DebugText("Hello, World!")) -- adds the debug text to the logic start.` 
+```lua
+local LogicStart = MISSION.LogicStart("Example Sample - DebugText")                                           
+LogicStart.wireCollection.Add(MISSION.DebugText("Hello, World!")) -- adds the debug text to the logic start.
+```
    
 ## `DisplayMessage(int localisedStringId,int duration,int priority = 100, int flags = 65536, string note = "DisplayMessage()", int r = 55, int g = 255, int b = 0)`
 Creates a node that displays a message to the player. 
@@ -159,8 +168,10 @@ Optional Parameters:
 * b        : The amount of blue to the color of this definition.
 
 ### Example
-`local LogicStart = MISSION.LogicStart("Example Sample - DisplayMessage")`
-`LogicStart.wireCollection.Add(MISSION.DisplayMessage(0,5))`
+```lua
+local LogicStart = MISSION.LogicStart("Example Sample - DisplayMessage")
+LogicStart.wireCollection.Add(MISSION.DisplayMessage(0,5))
+```
 
 ## `MusicControl(int type, [ int flags = 1, string note = "", int r = 55, int g = 100, int b = 255)`
 Controls the type of music that is playing in-game.
@@ -179,8 +190,11 @@ Optional Parameters:
 * b        : The amount of blue to the color of this definition.
 
 ### Example
-`local LogicStart = MISSION.LogicStart("Example Sample - MusicControl")`                      
-`LogicStart.wireCollection.Add(MISSION.MusicControl(2)) -- Set music type to chase type` 
+The example below plays the chase music in the game.
+```lua
+local LogicStart = MISSION.LogicStart("Example Sample - MusicControl")                      
+LogicStart.wireCollection.Add(MISSION.MusicControl(2)) -- Set music type to chase type
+``` 
 
 ## `FadeIn(float duration=0.3f,byte R = 0, byte G = 0, byte B = 0, byte A = 0, string note = "FadeIn()", int r = 255, int g = 200, int b = 128)`
 Fades in screen, this is a automatic function derivated from `FadeControl` which is why `FadeControl` isn't present here.                          
@@ -241,9 +255,12 @@ Optional Parameters:
 * g        : The amount of green to the color of this definition.
 * b        : The amount of blue to the color of this definition.
 ### Example
-`-- Let's say the variable "Player" is a actor and exists in your mission`                    
-`local playerIsDead = MISSION.CharacterHasDied(Player)`                    
-`playerIsDead.wireCollection.Add(MISSION.FailMission(0)) -- fail the mission`      
+This example fails the mission when the player is dead
+```lua
+-- Let's say the variable "Player" is a actor and exists in your mission                    
+local playerIsDead = MISSION.CharacterHasDied(Player)                    
+playerIsDead.wireCollection.Add(MISSION.FailMission(0)) -- fail the mission
+```      
 
 ## `MissionComplete(bool nodelay=true,string note = "", int r = 0, int g = 200, int b = 122)`  
 Completes the mission, depending on your mission it can play part 1, 2, 3, etc. of your mission until it's complete.
@@ -331,8 +348,10 @@ Optional Parameters:
 * b        : The amount of blue to the color of this definition.
 
 ### Example
-`-- Creates the player`                                  
-`local Player = MISSION.CreateCharacter(-1894.65, 1, -453.17, 0, 1, "Player", -1, -1, 1.0, 0.0, 0, 1.0)`
+This example creates  the player                                  
+```lua
+local Player = MISSION.CreateCharacter(-1894.65, 1, -453.17, 0, 1, "Player", -1, -1, 1.0, 0.0, 0, 1.0)
+```
 
 ## `CreateVehicle(float x, float y, float z, float angle, int vehicleId, int colorId, [ string note="", int flags = 302186497, float damage = 0, float softness=1, float weight=1f, float fragility=1, int r = 0, int g = 200, int b = 122)`
 Creates a actor of the type of Vehicle.
@@ -359,8 +378,10 @@ Optional Parameters:
 * b        : The amount of blue to the color of this definition.
 
 ### Example
-`-- This example creates a Ford Bruiser in downtown.`                                 
-`local Vehicle = MISSION.CreateVehicle(-836.8671, 0.5190547, 1486.318, 0, 0x6, 0, "Vehicle")`
+This example creates a Ford Bruiser in downtown.
+```lua                                 
+local Vehicle = MISSION.CreateVehicle(-836.8671, 0.5190547, 1486.318, 0, 0x6, 0, "Vehicle")
+```
 
 ## `CreateCharacterInVehicle(Actor vehicle, int role, string personality, int personalityId, int personalityIndex, float health, float felony, int weapon, float vulnerability, float sx = 0, float sy = 0, float sz = 0, byte seatType = 2, string note = "", int flags = 131073, byte r = 0, byte g = 155, int b = 200)`
 Creates a actor of the type of Character in a vehicle.                            
@@ -390,9 +411,11 @@ Optional Parameters:
 * b        : The amount of blue to the color of this definition.
 
 ### Example
-`-- Creates the player in a Ford Bruiser with a generic seat offset.`                    
-`local Vehicle = MISSION.CreateVehicle(-836.8671, 0.5190547, 1486.318, 0, 0x6, 0, "Vehicle")`              
-`local Player = MISSION.CreateCharacterInVehicle(Vehicle, 0, 1, "Player", -1, -1, 1.0, 0.0, 0, 1.0,      -0.1, -0.1, 0.1, 1)`
+This example creates the player in a '69 Bruiser with a generic seat offset.
+```lua           
+local Vehicle = MISSION.CreateVehicle(-836.8671, 0.5190547, 1486.318, 0, Vehicle.Mustang_Grey, 0, "Vehicle")              
+local Player = MISSION.CreateCharacterInVehicle(Vehicle, 0, 1, "Player", -1, -1, 1.0, 0.0, 0, 1.0,      -0.1, -0.1, 0.1, 1)
+```
 
 ## `CreateCollectable(float x, float y, float z, int type, int clips, [ float rotation = 0, string note = "", int flags = 1, byte r = 200, byte g = 0, int b = 255)`
 Creates a collectable, a item that you can collect in the game.
@@ -413,9 +436,11 @@ Optional Parameters:
 * g        : The amount of green to the color of this definition.
 * b        : The amount of blue to the color of this definition.
 
-### Example
-`-- The example creates a machine gun like if it was lying down in the ground.`                     
-`local machineGun = CreateCollectable(0,0,0, COLLECTABLE_MG, math.rad(90), "Machine Gun")`
+### Example`
+This example creates a machine gun like if it was lying down in the ground.
+```lua                    
+local machineGun = CreateCollectable(0,0,0, COLLECTABLE_MG, math.rad(90), "Machine Gun")
+```
 
 ## `CreateObjectiveIcon(float x, float y, float z, [ int height = 1, int maxAdaptiveHeight = 0, int type = 0, bool canGoUp = true, string note = "", int r = 255, int g = 200, int b = 122)` 
 Creates a objective icon in your minimap.                          
@@ -466,3 +491,81 @@ Optional Parameters:
 
 ### Example
 No example available for this function.
+
+# Camera
+
+## `CreateCamera(float x, float y, float z, double pitch, double yaw, double roll, [ float cameraZoom = 1, float speed = 1, float blur = 0, Actor lookAt = null, Actor attachTo = null, string note = "", int flags = 0, byte r = 0, byte g = 155, int b = 200)`
+Creates a cutscene camera that can be used with [`CameraSelect()`](https://github.com/BuilderDemo7/Zartex2/wiki/Mission#cameraselectactor-target-int-cameratype--float-duration--0-float-blendtime--0-float-thrillcamzoom--1-float-thrillcamspeed--1-float-thrillcamblur--0-int-flags--0-string-note--cameraselect-int-r--128-int-g--0-int-b--255) method.                                                  
+
+Returns:
+* [`Actor`](https://github.com/BuilderDemo7/Zartex2/wiki/Actor-Class) class of this type of node.
+* **Otherwise**: A error if arguments are invalid.
+
+Required Parameters:
+* x,y,z : The coordinates of this camera, depending on the optional parameter "attachTo" the coordinates are relative.                            
+* pitch,yaw,roll : The rotation of this camera.
+
+Optional Parameters:
+* cameraZoom     : The zoom defined to this camera from 1 to any.                      
+* speed          : The game's speed when the camera is in use.                      
+* blur           : The amount of motion-blur when the camera is in use.                      
+* lookAt         : The actor to the camera to look to.                      
+* attachTo       : The actor that this camera will be attached to.                      
+* note           : A note you want to add to this definition.                                            
+* flags          : A number containing extra information for this definition.                      
+* r              : The amount of red to the color of this definition.                      
+* g              : The amount of green to the color of this definition.                      
+* b              : The amount of blue to the color of this definition.                      
+
+### Example
+No example available for this function.
+
+## `CameraSelect(Actor target, int cameraType, [ float duration = 0, float blendTime = 0, float thrillCamZoom = 1, float thrillCamSpeed = 1, float thrillCamBlur = 0, int flags = 0, string note = "CameraSelect()", int r = 128, int g = 0, int b = 255)`
+Selects a cinematic camera set.                                                                                     
+
+Returns:
+* [`Actor`](https://github.com/BuilderDemo7/Zartex2/wiki/Actor-Class) class of this type of node.
+* **Otherwise**: A error if arguments are invalid.
+
+Required Parameters:
+* target : The camera's target depending on the `cameraType` parameter.
+* cameraType : The type of camera to be selected, you can use 1 for cinematic camera 
+
+Optional Parameters:
+* cameraZoom     : The zoom defined to this camera from 1 to any.                      
+* speed          : The game's speed when the camera is in use.                      
+* blur           : The amount of motion-blur when the camera is in use.                      
+* lookAt         : The actor to the camera to look to.                      
+* attachTo       : The actor that this camera will be attached to.                      
+* note           : A note you want to add to this definition.                                            
+* flags          : A number containing extra information for this definition.                      
+* r              : The amount of red to the color of this definition.                      
+* g              : The amount of green to the color of this definition.                      
+* b              : The amount of blue to the color of this definition.                      
+
+### Example
+The example below creates a camera that spins around the player.                        
+```lua
+local firstSel = nil
+local prevSel = nil
+local spinSpeed = 0.5
+local spinDuration = 0.1
+local cameraDistance = 10.0
+local cameraHeight = 1.5
+local lookAtPlayer = true
+for angle = 0, 360, 10 do
+    local ang = math.rad(angle)
+   local camera = MISSION.CreateCamera(math.sin(ang)*cameraDistance,cameraHeight,math.cos(ang)*cameraDistance,  0,lookAtPlayer and 0 or angle,0,  1,  1.0, 0,  lookAtPlayer and Player or nil, Player)
+   local sel = MISSION.CameraSelect(camera, 1, spinDuration/spinSpeed, spinDuration/spinSpeed,      1, 1, 0, 0x2)
+   if (prevSel == nil) then
+       firstSel = sel
+       LogicStart.Wires.Add(sel)
+	   else
+	   prevSel.Wires.Add(sel)
+   end
+   prevSel = sel
+   if (angle>=360) then
+      sel.Wires.Add(firstSel)
+   end  
+end
+```
