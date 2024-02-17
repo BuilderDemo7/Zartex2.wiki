@@ -20,7 +20,7 @@ OK, now, Create a new Lua file for example `tutorial.lua` and save it somewhere 
 
 Let's start up by creating our player:
 
-`local Player = MISSION.CreateCharacter(X,Y,Z,angle, 1, "Player", -1, -1, 1.0, 0.0, 0, 1.0)`
+`local Player = MISSION.CreateCharacter(X,Y,Z,angle, SKIN_TANNER, 1, "Player", -1, -1, 1.0, 0.0, 0, 1.0)`
 
 And don't forget to set what city in the game you're working with, for example:
 
