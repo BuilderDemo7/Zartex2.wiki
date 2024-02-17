@@ -20,16 +20,22 @@ OK, now, Create a new Lua file for example `tutorial.lua` and save it somewhere 
 
 Let's start up by creating our player:
 
-`local Player = MISSION.CreateCharacter(X,Y,Z,angle, SKIN_TANNER, 1, "Player", -1, -1, 1.0, 0.0, 0, 1.0)`
+```lua
+local Player = MISSION.CreateCharacter(X,Y,Z,angle, SKIN_TANNER, 1, "Player", -1, -1, 1.0, 0.0, 0, 1.0)
+```
 
 And don't forget to set what city in the game you're working with, for example:
 
-`MISSION.missionSummary.Level = "Miami_Day"`
+```lua
+MISSION.missionSummary.Level = "Miami_Day"
+```
 
 Good job! now let's begin scripting our logic for the mission where everything is really going to happen to the game!
 Let's start with our logic start:
 
-`local LogicStart = MISSION.LogicStart("Mission Name - Start")`
+```lua
+local LogicStart = MISSION.LogicStart("Mission Name - Start")
+```
 
 ## Driv3r Lua Operation
 Once you're all done scripting your Lua mission script: open Zartex 2.0;             
