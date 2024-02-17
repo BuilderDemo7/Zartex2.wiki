@@ -2,6 +2,8 @@
 `VehicleType` is a global variable containing vehicle types with names.                          
 Not all vehicle types are going to show here                        
 
+_NOTE: The vehicle types are listed by ID and not in alphabetical order_
+
 # Vehicle Types
 ## Global
 Applied to all cities.                               
