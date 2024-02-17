@@ -48,9 +48,11 @@ Optional Parameters:
 * b    : The amount of blue to the color of this definition.
 
 ### Example
-`local LogicStart = MISSION.LogicStart("Example Sample - LogicStart")`                       
-`-- Debug text (equivalent to print() function, but Driv3r disabled debug text)`                    
-`LogicStart.wireCollection.Add(MISSION.DebugText("Hello, World!")) -- adds functionality to LogicStart`   
+```lua
+local LogicStart = MISSION.LogicStart("Example Sample - LogicStart")                       
+-- Debug text (equivalent to print() function, but Driv3r disabled debug text)                    
+LogicStart.wireCollection.Add(MISSION.DebugText("Hello, World!")) -- adds functionality to LogicStart
+```   
  
 ## `ActorCreation(Actor actor, [ int activity=1, int flags=0, string note = "", int r = 0, int g = 200, int b = 122)`
 Spawns a actor in the actor list that hasn't spawned yet,           
