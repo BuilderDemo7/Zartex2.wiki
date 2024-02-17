@@ -12,6 +12,10 @@ Can be mostly used by experts if they plan into actually do any new stuff.
 * Vector3 property: `void SetPropertyValue(int id, float x, float y, float z)`
 * Vector4 property: `void SetPropertyValue(int id, float x, float y, float z, float w)`
 * Text file property: `void SetPropertyValue(int id, short index, short value)`
-* Actor property: `void SetPropertyValue(int id, Actor actor)`
+* Actor property: `void SetPropertyValue(int id, Actor actor)`                       
+### Get property value
+* `double GetPropertyValue(int id)`                                                          
+_NOTE: Only supports only float, integer and actor property types at the moment_                                         
+Returns nil or a number that can match a float, integer and actor ID value.                                                                   
 ### Color
 * Change color: `SetColor(byte r, byte g, byte b, [ byte a = 255)`
