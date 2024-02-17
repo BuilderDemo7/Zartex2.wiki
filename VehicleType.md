@@ -1,8 +1,9 @@
 # Description
-`VehicleType` is a global variable containing vehicle types with names.                          
-Not all vehicle types are going to show here                        
+`VehicleType` is a global variable enum containing vehicle types with names.                                                          
+_NOTE: The vehicle types are listed by ID and not in alphabetical order_                                  
 
-_NOTE: The vehicle types are listed by ID and not in alphabetical order_
+Usage:                                                                    
+ `VehicleType.<Vehicle Type>`                                    
 
 # Vehicle Types
 ## Global
